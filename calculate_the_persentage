@@ -1,0 +1,10 @@
+#Kaiden scored 40,70,50, and 60 out of 100 in maths science english and coding.Find the persentage he got
+print("marks obtained in all subjects")
+maths = int(input("maths:"))
+science = int(input("science:"))
+english = int(input("english:"))
+coding = int(input("coding:"))
+
+sum = maths+science+english+coding
+perc = (sum/400)*100
+print("perc of Kaiden:", perc)
